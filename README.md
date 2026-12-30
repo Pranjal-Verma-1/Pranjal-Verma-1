@@ -60,7 +60,7 @@ I enjoy working across the application stack, with a particular interest in back
 
 ## 💼 Experience
 
-### Full-Stack + AI Intern · VKAPS IT Solutions Pvt. Ltd.
+### AI Full-Stack Intern · VKAPS IT Solutions Pvt. Ltd.
 **Sep 2026 – Dec 2026 · Indore, India**
 
 - Built **TaskFlow**, a team task manager using Next.js App Router, TypeScript, and Tailwind CSS, with Server Components and Server Actions.
@@ -69,14 +69,14 @@ I enjoy working across the application stack, with a particular interest in back
 - Built a RAG pipeline over tasks and comments using chunking, embeddings, and vector search; streamed responses over SSE with the Vercel AI SDK.
 - Added per-user quotas, retries, model-error handling, and prompt-injection tests.
 
-### Software Engineer Intern · Talking Crooks IT Pvt. Ltd.
+### Technical Intern · Talking Crooks IT Pvt. Ltd.
 **Aug 2026 – Oct 2026 · Remote**
 
 - Developed **TabelaWala**, a dairy management application using Java, Spring Boot, Spring Data JPA (Hibernate), and MySQL.
 - Created REST APIs for farmer and customer records and daily milk collection entries.
 - Prototyped responsive screens and user flows, tested APIs with Postman, and collaborated through GitHub code reviews.
 
-### Full-Stack Developer Intern · Ypsilon IT Solutions Pvt. Ltd.
+### Full-Stack Intern · Ypsilon IT Solutions Pvt. Ltd.
 **May 2025 – Aug 2025 · Indore, India**
 
 - Developed modules for **AlphaShop**, an e-commerce application, using J2EE (Servlets, JSP, JDBC) and MySQL.
