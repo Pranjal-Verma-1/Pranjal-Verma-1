@@ -131,16 +131,31 @@ An AI-powered code helper that explains Java code, identifies logic errors, and 
 
 ---
 
+## 📈 Contribution Activity
+
+<div align="center">
+
+<a href="https://github.com/Pranjal-Verma-1">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Pranjal-Verma-1&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub contribution activity over the last 31 days" />
+</a>
+
+</div>
+
+---
+
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Pranjal-Verma-1&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Pranjal's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pranjal-Verma-1&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Pranjal-Verma-1&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+<a href="https://github.com/Pranjal-Verma-1">
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Pranjal-Verma-1&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Pranjal's GitHub statistics" />
+</a>
+<a href="https://github.com/Pranjal-Verma-1">
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Pranjal-Verma-1&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used programming languages" />
+</a>
 
 </div>
+
 
 ---
 
