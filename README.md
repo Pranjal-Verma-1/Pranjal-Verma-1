@@ -12,6 +12,9 @@ I build practical web applications with **Java, Spring Boot, React, and modern b
 <a href="https://www.linkedin.com/in/pranjal-verma-b0aa0b251/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
+<a href="https://portfolio-pranjal-verma-1.vercel.app">
+  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-7C3AED?logo=vercel&logoColor=white" alt="Visit Portfolio" />
+</a>
 
 </div>
 
@@ -128,6 +131,14 @@ An AI-powered code helper that explains Java code, identifies logic errors, and 
 - Supports exporting Java files.
 
 [Live Demo](https://syntax-visual-kit.sharphaven514.chatgpt.site/) · [Workspace](https://syntax-visual-kit.sharphaven514.chatgpt.site/workspace)
+
+
+### [Pranjal's Portfolio – Personal Developer Website](https://github.com/Pranjal-Verma-1/portfolio)
+**Astro · TypeScript · Tailwind CSS · GSAP · Three.js · Lenis**
+
+My personal developer portfolio, presenting my experience, selected projects, and work in one place.
+
+[Visit Portfolio](https://portfolio-pranjal-verma-1.vercel.app) · [Source Code](https://github.com/Pranjal-Verma-1/portfolio)
 
 ---
 
